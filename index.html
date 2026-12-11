@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dra. Danielle Novais | Advocacia em Itabuna</title>
+<meta name="description" content="Dra. Danielle Novais, advogada em Itabuna/BA. Inventário, consumidor, previdenciário, trabalhista e família. Escritório na Rua Santos Dumont, 52, Alto Maron.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --creme:#FAF6EE; --creme2:#F3EBDB; --marinho:#3A2A1E; --marinho2:#54382A;
+  --dourado:#B98A2F; --dourado2:#C9A24B; --texto:#2A2A26; --suave:#5C5A52;
+  --branco:#FFFFFF; --linha:#E4D9C4; --verde:#1FA855;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',system-ui,sans-serif;background:var(--creme);color:var(--texto);line-height:1.6}
+img{max-width:100%;display:block}
+.wrap{max-width:1120px;margin:0 auto;padding-left:24px;padding-right:24px}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;line-height:1.15;color:var(--marinho)}
+.eyebrow{letter-spacing:.18em;text-transform:uppercase;font-size:.78rem;font-weight:800;color:var(--dourado)}
+.btn{display:inline-flex;align-items:center;gap:.55rem;background:var(--verde);color:#fff;font-weight:800;
+  padding:.95rem 1.7rem;border-radius:999px;text-decoration:none;font-size:1rem;box-shadow:0 10px 24px rgba(31,168,85,.28);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.alt{background:transparent;color:var(--marinho);box-shadow:inset 0 0 0 2px var(--marinho)}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(250,246,238,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--linha)}
+.hd{padding-top:14px;padding-bottom:14px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--marinho)}
+.mono{width:46px;height:46px;border-radius:12px;background:var(--marinho);color:var(--dourado2);
+  font-family:'Fraunces',Georgia,serif;font-weight:700;font-size:1.05rem;display:flex;align-items:center;justify-content:center;flex:none}
+.brand b{font-family:'Fraunces',Georgia,serif;font-size:1.12rem;display:block;line-height:1.2}
+.brand span{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--dourado);font-weight:800}
+nav{display:flex;gap:26px;align-items:center}
+nav a{color:var(--marinho);text-decoration:none;font-weight:700;font-size:.95rem}
+nav a.wa{background:var(--verde);color:#fff;padding:.6rem 1.15rem;border-radius:999px}
+.menu-btn{display:none;background:none;border:2px solid var(--marinho);color:var(--marinho);border-radius:10px;
+  padding:.45rem .9rem;font-weight:800;font-family:inherit;cursor:pointer;flex:none}
+/* hero */
+.hero{padding:64px 0 56px;background:linear-gradient(160deg,var(--creme) 55%,var(--creme2))}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(2.1rem,4.6vw,3.4rem);margin:14px 0 18px}
+.hero h1 em{font-style:normal;color:var(--dourado)}
+.hero p.lead{font-size:1.13rem;color:var(--suave);max-width:34rem}
+.provas{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 30px}
+.provas span{background:#fff;border:1px solid var(--linha);border-radius:999px;padding:.45rem 1rem;font-weight:700;font-size:.88rem;color:var(--marinho)}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px}
+.hero-foto{position:relative}
+.arco{border-radius:999px 999px 24px 24px;overflow:hidden;border:6px solid #fff;box-shadow:0 24px 50px rgba(58,42,30,.18)}
+.citacao{margin-top:22px;background:var(--marinho);color:#F5EDDA;border-radius:18px;padding:22px 26px}
+.citacao p{font-family:'Fraunces',Georgia,serif;font-size:1.18rem;line-height:1.4}
+.citacao small{display:block;margin-top:8px;color:var(--dourado2);font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:.72rem}
+/* hero foto recortada (rembg) sobre arco */
+.hero-foto{max-width:440px;margin:0 auto;width:100%}
+.hero-foto-visual{position:relative}
+.hero-foto .arco{position:absolute;inset:6% 4% 0 4%;border:none;overflow:visible;box-shadow:none;
+  border-radius:999px 999px 28px 28px;background:linear-gradient(180deg,var(--marinho2),var(--marinho))}
+.hero-foto .anel{position:absolute;inset:2.5% 0 0 0;border-radius:999px 999px 32px 32px;
+  border:2px solid var(--dourado2);opacity:.55;pointer-events:none}
+.hero-foto img{position:relative;display:block;width:88%;height:auto;margin:0 auto;padding-top:7%;
+  filter:drop-shadow(0 24px 34px rgba(58,42,30,.28))}
+.brand .mono{font-size:1.05rem;letter-spacing:normal;text-transform:none;color:var(--dourado2);font-weight:700}
+.brand b{color:var(--marinho);letter-spacing:normal;text-transform:none}
+.sobre .arco img{width:100%;height:auto}
+/* dor */
+section{padding:72px 0}
+.sec-head{max-width:42rem;margin-bottom:40px}
+.sec-head h2{font-size:clamp(1.7rem,3.4vw,2.4rem);margin:12px 0 12px}
+.sec-head p{color:var(--suave);font-size:1.05rem}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#fff;border:1px solid var(--linha);border-radius:20px;padding:28px}
+.card .num{font-family:'Fraunces',Georgia,serif;color:var(--dourado);font-size:1.5rem;font-weight:700}
+.card h3{font-size:1.18rem;margin:10px 0 8px}
+.card p{color:var(--suave);font-size:.98rem}
+/* áreas */
+.areas{background:#fff;border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)}
+.area{display:grid;grid-template-columns:70px 1fr auto;gap:20px;align-items:center;padding:24px 6px;border-bottom:1px solid var(--linha)}
+.area:last-of-type{border-bottom:none}
+.area .n{font-family:'Fraunces',Georgia,serif;font-size:1.6rem;color:var(--dourado2);font-weight:700}
+.area h3{font-size:1.25rem;margin-bottom:4px}
+.area p{color:var(--suave);max-width:38rem}
+.area a{color:var(--verde);font-weight:800;text-decoration:none;white-space:nowrap}
+/* como funciona */
+.passos{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.passo{background:var(--creme2);border-radius:20px;padding:26px}
+.passo .num{width:40px;height:40px;border-radius:50%;background:var(--marinho);color:var(--dourado2);
+  display:flex;align-items:center;justify-content:center;font-weight:800;margin-bottom:14px}
+.passo h3{font-size:1.05rem;margin-bottom:6px}
+.passo p{color:var(--suave);font-size:.95rem}
+/* sobre */
+.sobre-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:52px;align-items:center}
+.sobre h2{font-size:clamp(1.7rem,3.4vw,2.4rem);margin:12px 0 16px}
+.sobre p{color:var(--suave);margin-bottom:14px;font-size:1.03rem}
+.check{list-style:none;margin:20px 0 28px;display:grid;gap:10px}
+.check li{padding-left:32px;position:relative;font-weight:600;color:var(--marinho)}
+.check li::before{content:"✓";position:absolute;left:0;top:0;width:22px;height:22px;border-radius:50%;
+  background:var(--dourado2);color:#fff;font-size:.8rem;display:flex;align-items:center;justify-content:center;font-weight:800}
+/* diferenciais */
+.faixa{background:var(--marinho);color:#F5EDDA}
+.faixa h2{color:#fff}
+.faixa .sec-head p{color:#C9D4E4}
+.difs{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.dif{border:1px solid rgba(201,162,75,.45);border-radius:20px;padding:28px}
+.dif h3{color:var(--dourado2);font-size:1.18rem;margin-bottom:8px}
+.dif p{color:#D8E0EC;font-size:.98rem}
+/* cta + contato */
+.cta-final{text-align:center}
+.cta-final h2{font-size:clamp(1.8rem,3.6vw,2.6rem);max-width:36rem;margin:12px auto 14px}
+.cta-final p{color:var(--suave);max-width:34rem;margin:0 auto 28px}
+.contato{background:#fff;border-top:1px solid var(--linha)}
+.contato-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.info{list-style:none;display:grid;gap:16px;margin-top:24px}
+.info li{display:flex;gap:14px;align-items:flex-start}
+.info .ic{width:42px;height:42px;flex:none;border-radius:12px;background:var(--creme2);display:flex;align-items:center;justify-content:center;font-size:1.1rem}
+.info b{display:block;color:var(--marinho)}
+.info span,.info a{color:var(--suave);text-decoration:none}
+form{background:var(--creme);border:1px solid var(--linha);border-radius:22px;padding:30px;display:grid;gap:16px}
+form label{font-weight:700;color:var(--marinho);font-size:.92rem;display:grid;gap:6px}
+form input,form select,form textarea{font-family:inherit;font-size:1rem;padding:.8rem 1rem;border:1px solid var(--linha);
+  border-radius:12px;background:#fff;color:var(--texto);width:100%}
+form button{border:none;cursor:pointer;justify-content:center;font-family:inherit}
+footer{background:var(--marinho);color:#C9D4E4;padding:36px 0;font-size:.92rem}
+.foot{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center}
+footer b{color:#fff;font-family:'Fraunces',Georgia,serif}
+footer a{color:var(--dourado2);text-decoration:none;font-weight:700}
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:60;width:60px;height:60px;border-radius:50%;
+  background:var(--verde);color:#fff;display:flex;align-items:center;justify-content:center;
+  font-size:1.7rem;text-decoration:none;box-shadow:0 14px 30px rgba(31,168,85,.4)}
+@media(max-width:900px){
+  .hero-grid,.sobre-grid,.contato-grid{grid-template-columns:1fr}
+  .cards,.difs{grid-template-columns:1fr}
+  .passos{grid-template-columns:1fr 1fr}
+  nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--creme);
+    flex-direction:column;align-items:flex-start;padding:18px 24px 24px;border-bottom:1px solid var(--linha);gap:16px}
+  nav.open{display:flex}
+  .menu-btn{display:block}
+  .brand b{font-size:1rem;white-space:normal}
+  .area{grid-template-columns:48px 1fr}
+  .area a{grid-column:2}
+  section{padding:52px 0}
+}
+@media(max-width:520px){.passos{grid-template-columns:1fr}}
+/* reveal on scroll (sem CDN) */
+.js .reveal,.js .reveal-grupo>*{opacity:0;transform:translateY(26px);
+  transition:opacity .7s ease,transform .7s cubic-bezier(.22,.61,.36,1)}
+.js .reveal.visivel,.js .reveal-grupo.visivel>*{opacity:1;transform:none}
+.js .reveal-grupo.visivel>*:nth-child(2){transition-delay:.09s}
+.js .reveal-grupo.visivel>*:nth-child(3){transition-delay:.18s}
+.js .reveal-grupo.visivel>*:nth-child(4){transition-delay:.27s}
+.js .reveal-grupo.visivel>*:nth-child(5){transition-delay:.36s}
+@media (prefers-reduced-motion:reduce){
+  .js .reveal,.js .reveal-grupo>*{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hd">
+    <a class="brand" href="#">
+      <span class="mono">DN</span>
+      <span><b>Dra. Danielle Novais</b><span>Advocacia e Consultoria · Itabuna/BA</span></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu">☰ Menu</button>
+    <nav id="nav">
+      <a href="#areas">Áreas de atuação</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+      <a class="wa" href="https://wa.me/5573988614507?text=Ol%C3%A1%2C%20Dra.%20Danielle%2C%20tudo%20bem%3F%20Gostaria%20de%20falar%20sobre%20o%20meu%20caso." target="_blank" rel="noopener">Falar no WhatsApp</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Advocacia e Consultoria Jurídica · Itabuna/BA</p>
+        <h1>Seus direitos defendidos com <em>respeito e compromisso.</em></h1>
+        <p class="lead">Inventário, consumidor, previdenciário, trabalhista e família. Você conta o seu caso pelo WhatsApp e entende os próximos passos com clareza, sem juridiquês.</p>
+        <div class="provas">
+          <span>Escritório em Itabuna/BA</span>
+          <span>Alto Maron</span>
+          <span>Advocacia e consultoria jurídica</span>
+        </div>
+        <div class="hero-ctas">
+          <a class="btn" href="https://wa.me/5573988614507?text=Ol%C3%A1%2C%20Dra.%20Danielle%2C%20tudo%20bem%3F%20Gostaria%20de%20falar%20sobre%20o%20meu%20caso." target="_blank" rel="noopener">Conversar no WhatsApp</a>
+          <a class="btn alt" href="#areas">Ver áreas de atuação</a>
+        </div>
+      </div>
+      <div class="hero-foto reveal">
+        <div class="hero-foto-visual">
+          <div class="arco" aria-hidden="true"></div>
+          <div class="anel" aria-hidden="true"></div>
+          <img src="foto-recortada.svg" alt="Dra. Danielle Novais, advogada em Itabuna" width="720" height="960">
+        </div>
+        <div class="citacao">
+          <p>“Justiça é direito, respeito e compromisso com toda a sociedade.”</p>
+          <small>Danielle Novais · Advocacia e Consultoria Jurídica</small>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Quando procurar ajuda</p>
+        <h2>Situações que pedem orientação jurídica</h2>
+        <p>Se você se reconhece em alguma destas situações, vale conversar antes de assinar, pagar ou desistir de um direito.</p>
+      </div>
+      <div class="cards reveal-grupo">
+        <div class="card">
+          <div class="num">01</div>
+          <h3>Herança e inventário parados</h3>
+          <p>Quando um familiar falece, o inventário organiza a partilha dos bens. Quanto antes começar, menor o risco de conflitos e custos maiores.</p>
+        </div>
+        <div class="card">
+          <div class="num">02</div>
+          <h3>Benefício negado ou direito do trabalhador</h3>
+          <p>INSS que nega, verbas que não foram pagas, demissão sem acerto correto. Entender o que é seu por direito é o primeiro passo.</p>
+        </div>
+        <div class="card">
+          <div class="num">03</div>
+          <h3>Compra, cobrança ou família</h3>
+          <p>Produto com defeito, cobrança indevida, divórcio, guarda e pensão. Situações do dia a dia também têm solução jurídica.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="areas" id="areas">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Áreas de atuação</p>
+        <h2>Em que posso ajudar você</h2>
+        <p>Atuação em diversas áreas do direito, com atendimento próximo e estratégia para cada caso.</p>
+      </div>
+
+      <div class="area reveal">
+        <div class="n">01</div>
+        <div><h3>Inventário</h3><p>Organização da herança e partilha de bens com segurança jurídica para toda a família.</p></div>
+        <a href="https://wa.me/5573988614507?text=Ol%C3%A1%2C%20Dra.%20Danielle%2C%20tudo%20bem%3F%20Preciso%20de%20ajuda%20com%20um%20invent%C3%A1rio." target="_blank" rel="noopener">Perguntar →</a>
+      </div>
+      <div class="area reveal">
+        <div class="n">02</div>
+        <div><h3>Direito do Consumidor</h3><p>Cobranças indevidas, negativação, produtos e serviços com problema. Seus direitos como consumidor defendidos.</p></div>
+        <a href="https://wa.me/5573988614507?text=Ol%C3%A1%2C%20Dra.%20Danielle%2C%20tudo%20bem%3F%20Preciso%20de%20ajuda%20com%20um%20problema%20de%20consumo." target="_blank" rel="noopener">Perguntar →</a>
+      </div>
+      <div class="area reveal">
+        <div class="n">03</div>
+        <div><h3>Direito Previdenciário</h3><p>Aposentadorias, benefícios e revisões junto ao INSS para você receber o que é seu por direito.</p></div>
+        <a href="https://wa.me/5573988614507?text=Ol%C3%A1%2C%20Dra.%20Danielle%2C%20tudo%20bem%3F%20Tenho%20d%C3%BAvidas%20sobre%20um%20benef%C3%ADcio%20do%20INSS." target="_blank" rel="noopener">Perguntar →</a>
+      </div>
+      <div class="area reveal">
+        <div class="n">04</div>
+        <div><h3>Direito Trabalhista</h3><p>Verbas rescisórias, horas extras e direitos do trabalhador defendidos com estratégia.</p></div>
+        <a href="https://wa.me/5573988614507?text=Ol%C3%A1%2C%20Dra.%20Danielle%2C%20tudo%20bem%3F%20Preciso%20de%20ajuda%20com%20direitos%20trabalhistas." target="_blank" rel="noopener">Perguntar →</a>
+      </div>
+      <div class="area reveal">
+        <div class="n">05</div>
+        <div><h3>Direito de Família</h3><p>Divórcio, guarda, pensão e questões familiares conduzidas com escuta e responsabilidade.</p></div>
+        <a href="https://wa.me/5573988614507?text=Ol%C3%A1%2C%20Dra.%20Danielle%2C%20tudo%20bem%3F%20Preciso%20de%20ajuda%20com%20uma%20quest%C3%A3o%20de%20fam%C3%ADlia." target="_blank" rel="noopener">Perguntar →</a>
+      </div>
+
+      <p style="margin-top:28px"><a class="btn" href="https://wa.me/5573988614507?text=Ol%C3%A1%2C%20Dra.%20Danielle%2C%20tudo%20bem%3F%20Gostaria%20de%20falar%20sobre%20o%20meu%20caso." target="_blank" rel="noopener">Falar com a Dra. Danielle</a></p>
+    </div>
+  </section>
+
+  <section id="como-funciona">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Como funciona</p>
+        <h2>Do primeiro contato à estratégia do caso</h2>
+        <p>Um caminho simples para você sair da dúvida e saber exatamente onde está.</p>
+      </div>
+      <div class="passos reveal-grupo">
+        <div class="passo"><div class="num">1</div><h3>Mensagem no WhatsApp</h3><p>Você conta a situação com suas palavras, sem compromisso.</p></div>
+        <div class="passo"><div class="num">2</div><h3>Análise do caso</h3><p>Seus documentos e a sua situação são analisados com atenção.</p></div>
+        <div class="passo"><div class="num">3</div><h3>Estratégia clara</h3><p>Você entende os caminhos possíveis, prazos e próximos passos.</p></div>
+        <div class="passo"><div class="num">4</div><h3>Acompanhamento</h3><p>Atendimento próximo, com escritório em Itabuna para receber você.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sobre" id="sobre" style="padding-top:0">
+    <div class="wrap sobre-grid reveal">
+      <div class="arco"><img src="foto-danielle.svg" alt="Dra. Danielle Novais, advogada em Itabuna" width="720" height="960" loading="lazy"></div>
+      <div>
+        <p class="eyebrow">Sobre</p>
+        <h2>Olá, sou a Dra. Danielle Novais</h2>
+        <p>Advogada em Itabuna/BA, à frente da Danielle Novais Advocacia e Consultoria Jurídica, com escritório no bairro Alto Maron. Atuo em diversas áreas do direito para que você não precise procurar um profissional diferente para cada problema.</p>
+        <p>Meu compromisso é unir técnica e atendimento próximo: você entende o seu caso, sabe o que esperar e é acompanhado em cada etapa, com respeito e compromisso.</p>
+        <ul class="check">
+          <li>Inventário, consumidor e previdenciário</li>
+          <li>Trabalhista e direito de família</li>
+          <li>Escritório na Rua Santos Dumont, 52, Alto Maron</li>
+          <li>Advocacia e consultoria jurídica em Itabuna/BA</li>
+        </ul>
+        <a class="btn" href="https://wa.me/5573988614507?text=Ol%C3%A1%2C%20Dra.%20Danielle%2C%20tudo%20bem%3F%20Gostaria%20de%20falar%20sobre%20o%20meu%20caso." target="_blank" rel="noopener">Começar a conversa</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="faixa">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Diferenciais</p>
+        <h2>Advocacia perto de você</h2>
+        <p>Direito, respeito e compromisso, do primeiro atendimento à conclusão do caso.</p>
+      </div>
+      <div class="difs reveal-grupo">
+        <div class="dif"><h3>Várias áreas, um só escritório</h3><p>Inventário, consumidor, INSS, trabalho e família resolvidos com a mesma profissional que conhece o seu caso.</p></div>
+        <div class="dif"><h3>Atendimento próximo</h3><p>Você fala diretamente com a advogada, com escuta, clareza e respeito pelo seu momento.</p></div>
+        <div class="dif"><h3>Consultoria jurídica</h3><p>Orientação para você decidir com segurança antes de assinar, pagar ou entrar com uma ação.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-final">
+    <div class="wrap reveal">
+      <p class="eyebrow">Primeiro passo</p>
+      <h2>Conte o seu caso e entenda seus direitos</h2>
+      <p>Uma conversa pelo WhatsApp já ajuda a enxergar os caminhos. Sem compromisso e com sigilo profissional.</p>
+      <a class="btn" href="https://wa.me/5573988614507?text=Ol%C3%A1%2C%20Dra.%20Danielle%2C%20tudo%20bem%3F%20Gostaria%20de%20falar%20sobre%20o%20meu%20caso." target="_blank" rel="noopener">Falar no WhatsApp agora</a>
+    </div>
+  </section>
+
+  <section class="contato" id="contato">
+    <div class="wrap contato-grid reveal">
+      <div>
+        <p class="eyebrow">Contato</p>
+        <h2 style="font-size:clamp(1.7rem,3.4vw,2.4rem);margin:12px 0">Fale com a Dra. Danielle</h2>
+        <p style="color:var(--suave)">Preencha o formulário ao lado ou chame direto no WhatsApp. A mensagem chega organizada e a resposta é pessoal.</p>
+        <ul class="info">
+          <li><span class="ic">💬</span><div><b>WhatsApp</b><a href="https://wa.me/5573988614507" target="_blank" rel="noopener">(73) 98861-4507</a></div></li>
+          <li><span class="ic">📍</span><div><b>Escritório</b><span>Rua Santos Dumont, 52, Alto Maron, Itabuna/BA</span></div></li>
+          <li><span class="ic">📷</span><div><b>Instagram</b><a href="https://www.instagram.com/daniellediasnovais_adv" target="_blank" rel="noopener">@daniellediasnovais_adv</a></div></li>
+          <li><span class="ic">⚖️</span><div><b>Áreas</b><span>Inventário, consumidor, previdenciário, trabalhista e família</span></div></li>
+        </ul>
+      </div>
+      <form id="formContato">
+        <label>Seu nome
+          <input type="text" id="fNome" placeholder="Como posso te chamar?" required>
+        </label>
+        <label>Assunto
+          <select id="fAssunto">
+            <option>Inventário</option>
+            <option>Direito do Consumidor</option>
+            <option>Direito Previdenciário (INSS)</option>
+            <option>Direito Trabalhista</option>
+            <option>Direito de Família</option>
+            <option>Outro assunto</option>
+          </select>
+        </label>
+        <label>Formato preferido
+          <select id="fFormato">
+            <option>Presencial em Itabuna</option>
+            <option>Conversa pelo WhatsApp</option>
+            <option>Ainda não sei</option>
+          </select>
+        </label>
+        <label>Mensagem (opcional)
+          <textarea id="fMsg" rows="3" placeholder="Conte um pouco da sua situação"></textarea>
+        </label>
+        <button class="btn" type="submit">Enviar pelo WhatsApp</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div><b>Dra. Danielle Novais</b> · Advocacia e Consultoria Jurídica · Itabuna/BA</div>
+    <div><a href="https://wa.me/5573988614507" target="_blank" rel="noopener">WhatsApp (73) 98861-4507</a> · <a href="https://www.instagram.com/daniellediasnovais_adv" target="_blank" rel="noopener">@daniellediasnovais_adv</a></div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5573988614507?text=Ol%C3%A1%2C%20Dra.%20Danielle%2C%20tudo%20bem%3F%20Gostaria%20de%20falar%20sobre%20o%20meu%20caso." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">💬</a>
+
+<script>
+document.getElementById('menuBtn').addEventListener('click',function(){
+  document.getElementById('nav').classList.toggle('open');
+});
+document.querySelectorAll('#nav a').forEach(function(a){
+  a.addEventListener('click',function(){document.getElementById('nav').classList.remove('open');});
+});
+document.getElementById('formContato').addEventListener('submit',function(e){
+  e.preventDefault();
+  var nome=document.getElementById('fNome').value.trim();
+  var assunto=document.getElementById('fAssunto').value;
+  var formato=document.getElementById('fFormato').value;
+  var msg=document.getElementById('fMsg').value.trim();
+  var texto='Olá, Dra. Danielle, tudo bem? Meu nome é '+nome+'. Assunto: '+assunto+'. Formato preferido: '+formato+'.';
+  if(msg){texto+=' Mensagem: '+msg;}
+  window.open('https://wa.me/5573988614507?text='+encodeURIComponent(texto),'_blank');
+});
+document.documentElement.classList.add('js');
+(function(){
+  var alvos=document.querySelectorAll('.reveal,.reveal-grupo');
+  if(!('IntersectionObserver' in window)||
+     window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+    alvos.forEach(function(el){el.classList.add('visivel')});
+    return;
+  }
+  var io=new IntersectionObserver(function(entradas){
+    entradas.forEach(function(e){
+      if(e.isIntersecting){e.target.classList.add('visivel');io.unobserve(e.target)}
+    });
+  },{threshold:.15,rootMargin:'0px 0px -40px 0px'});
+  alvos.forEach(function(el){io.observe(el)});
+  setTimeout(function(){alvos.forEach(function(el){el.classList.add('visivel')})},3500);
+})();
+</script>
+</body>
+</html>
